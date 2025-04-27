@@ -1,0 +1,1 @@
+<p>&copy; 2024 - 2025 Flower_r4sr0</p>

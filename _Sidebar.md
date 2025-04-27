@@ -1,1 +1,1 @@
-Under Construction
+[Home](https://github.com/FlowerYT6/Flower-Write/wiki)
